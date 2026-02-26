@@ -1,0 +1,28 @@
+[package]
+name = "o2-deposit-withdraw-examples"
+version = "0.1.0"
+edition = "2021"
+description = "Standalone examples for depositing and withdrawing funds on o2 via Fast Bridge contracts"
+
+[[bin]]
+name = "deposit-from-evm"
+path = "deposit_from_evm.rs"
+
+[[bin]]
+name = "deposit-from-fuel"
+path = "deposit_from_fuel.rs"
+
+[[bin]]
+name = "withdraw-to-fuel"
+path = "withdraw_to_fuel.rs"
+
+[[bin]]
+name = "withdraw-to-evm"
+path = "withdraw_to_evm.rs"
+
+[dependencies]
+ethers = "2"
+fuels = "0.76"
+tokio = { version = "1", features = ["full"] }
+hex = "0.4"
+eyre = "0.6"

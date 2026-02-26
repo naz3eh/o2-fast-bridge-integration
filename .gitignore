@@ -1,0 +1,8 @@
+node_modules/
+dist/
+typescript/dist/
+
+rust/target/
+
+.env
+*.log

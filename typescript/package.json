@@ -1,0 +1,21 @@
+{
+  "name": "o2-deposit-withdraw-examples",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Standalone examples for depositing and withdrawing funds on o2 via Fast Bridge contracts",
+  "scripts": {
+    "deposit:evm": "tsx deposit-from-evm.ts",
+    "deposit:fuel": "tsx deposit-from-fuel.ts",
+    "withdraw:fuel": "tsx withdraw-to-fuel.ts",
+    "withdraw:evm": "tsx withdraw-to-evm.ts"
+  },
+  "dependencies": {
+    "@o2exchange/sdk": "latest",
+    "ethers": "^6.0.0",
+    "fuels": "^0.100.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
